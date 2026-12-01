@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -285,7 +286,7 @@ PluginComponent {
             opacity: root.enabled ? 1.0 : 0.4
             enabled: root.enabled
 
-            DankIcon {
+            DIcon {
                 id: horizIcon
                 name: (root.enabled && root.activePort === root.detectedHeadsetMicPort) ? "headset_mic" : "computer"
                 size: (Theme.iconSize ? Theme.iconSize : 16) * 0.85
@@ -311,7 +312,7 @@ PluginComponent {
             opacity: root.enabled ? 1.0 : 0.4
             enabled: root.enabled
 
-            DankIcon {
+            DIcon {
                 id: vertIcon
                 name: (root.enabled && root.activePort === root.detectedHeadsetMicPort) ? "headset_mic" : "computer"
                 size: (Theme.iconSize ? Theme.iconSize : 16) * 0.85
